@@ -1,0 +1,82 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(160deg, #1c1c1c, #3a1f1f);
+  color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+.admin-container {
+  background: rgba(30, 30, 30, 0.95);
+  border: 2px solid #b22222;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(178, 34, 34, 0.5);
+  padding: 2rem;
+  width: 80%;
+  max-width: 900px;
+  margin: 2rem auto;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  color: #ff6347;
+}
+
+.btn {
+  display: inline-block;
+  margin: 0.5rem;
+  padding: 10px 20px;
+  border-radius: 8px;
+  background-color: #b22222;
+  color: #fff;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #ff6347;
+}
+
+.btn.danger {
+  background-color: #8b0000;
+}
+.btn.danger:hover {
+  background-color: #ff4500;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+table, th, td {
+  border: 1px solid #b22222;
+}
+th, td {
+  padding: 10px;
+  text-align: left;
+}
+
+input[type=text], input[type=password] {
+  width: 80%;
+  padding: 10px;
+  margin: 0.5rem 0;
+  border: 1px solid #b22222;
+  border-radius: 5px;
+  background: #2f2f2f;
+  color: #fff;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #b22222;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background-color: #ff6347;
+}
